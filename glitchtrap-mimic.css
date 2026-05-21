@@ -1,0 +1,39 @@
+/* Glitchtrap x Mimic — Revenge Theme */
+
+:root {
+  --background-primary:     #0d0a0f;
+  --background-secondary:   #140f1a;
+  --background-secondary-alt:#09060d;
+  --background-tertiary:    #09060d;
+  --background-floating:    #1c1525;
+  --background-modifier-hover: rgba(106,47,160,0.15);
+  --background-modifier-selected: rgba(106,47,160,0.3);
+
+  --text-normal:    #d4b8e8;
+  --text-muted:     #7a6490;
+  --text-link:      #c084fc;
+
+  --brand-experiment:     #6b2fa0;
+  --brand-experiment-560: #9b59d0;
+
+  --interactive-normal:   #7a6490;
+  --interactive-hover:    #c084fc;
+  --interactive-active:   #d4b8e8;
+  --interactive-muted:    #3d2060;
+
+  --channeltextarea-background: #1c1525;
+  --deprecated-card-bg: #140f1a;
+
+  --online-indicator:  #4dba4d;
+  --status-green-600:  #2a7a2a;
+  --mention-foreground: #c084fc;
+  --mention-background: rgba(106,47,160,0.3);
+}
+
+/* Barra de servidor */
+[class*="guilds"] { background: #09060d !important; }
+
+/* Scrollbar */
+::-webkit-scrollbar       { width: 4px; }
+::-webkit-scrollbar-track { background: #09060d; }
+::-webkit-scrollbar-thumb { background: #3d2060; border-radius: 4px; }
